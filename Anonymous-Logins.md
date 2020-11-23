@@ -2,7 +2,7 @@
 
 **Anonymous login feature is great for privacy enthusiasts however there are certain things you should know.**
 
-1. What is a Token Dispenser ?
+1. **What is a Token Dispenser?**
 
 	A token dispenser is a web client, that has around 150 real google accounts (inclusive of all servers), it distributes the AuthToken[2] for anyone how makes a request to it in a defined format.
 
@@ -12,13 +12,13 @@
 
 	(Why Xiaomi ? Because I had this device when I first started android developement, nothing else. China has nothing to do with it. Chill !)
 
-2. What is an AuthToken ?
+2. **What is an AuthToken?**
 
 	In simple terms its a token that lets you access PlayStore service.
 
 	There are other complementary tokens required to make the api work, but that's done via Aurora Store and not related to Dispensers, so I would prefer avoiding it.  
 
-3. Why do Aurora Store always say "Session-expired" ?
+3. **Why do Aurora Store always say "Session-expired"?**
 
 	There are multiple things that may cause it:
 
@@ -42,7 +42,7 @@
 
 	3. Tor connections [OR] Orbot setup, again Cloud Flare has some weird issues with TOR setup, I'm looking into it.
 
-5. What all data is sent to Google if I'm logged in as Anonymous.
+5. **What all data is sent to Google if I'm logged in as Anonymous.**
 
 	I won't lie, this is what and why I send these data to Google.
 
