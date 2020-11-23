@@ -1,4 +1,4 @@
-## Troubleshooting
+## Troubleshooting :gun: 
 
 - **Installation fails without warning post downloads.**
 
@@ -43,7 +43,7 @@
   3. Official Telegram Channel: [@AuroraOfficial](https://t.me/AuroraOfficial)
   4. GitLab: https://gitlab.com/AuroraOSS/AuroraStore/-/releases
 
-## Frequently Asked Questions
+## Frequently Asked Questions :speech_balloon: 
 
 - **Why the name "Aurora" Store?**
 
