@@ -76,11 +76,13 @@
   To provide basic functionalities, the following is sent:
 
   - a list of package names of your installed apps (for fetching updates). You can select apps to be blacklisted in order to avoid sending package info to Google.
+
   - your search queries and your downloads for obvious reasons.
 
   For anonymous logins, following data is sent to Aurora Dispenser Server:
 
   - a GET request to obtain a authentication token. This token is generated server side so no user data is leaked. All the requests are made to Google from the Dispenser Server's IP.
+
   - Aurora OSS follows a strict policy of no-logging, so no data is stored on the Dispenser Server.
 
   For more info read [will add once page is added]().
