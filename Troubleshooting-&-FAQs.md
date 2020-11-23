@@ -102,6 +102,8 @@
     - Under TOR Network: http://aurora7m7zxlrf4d.onion:8080
   3. Now retry Login as Anonymous.
 
+  <br>
+
   If you would like to create and host your own token dispenser server, check out the source code [here](https://github.com/whyorean/AuroraDispenser).
 
 - **Why would I use my own account? Is it safe?**
@@ -143,14 +145,17 @@
   - Root/System - By giving Aurora Store root or system permissions, it will automatically install apps in the background as soon as they are downloaded.
   - *Aurora Services* - By installing *Aurora Services* as a system app, *Aurora Store* can automatically install apps upon download completion in the background.
 
+<br>
+
 - **How do I use *Aurora Services*?**
 
   1. Install *Aurora Services* (preferably to the system).
+
   2. Open *Aurora Services* and follow the initial set-up instructions
+
   3. Open *Aurora Services*' settings and choose Aurora Services it as an install method.
-
+  
   You don't need to give *Aurora Store* system or root permissions; *Aurora Services* handles all install and uninstall requests in the background, which is why it has to be installed as a system app.
-
   Get Aurora Services from [here](https://gitlab.com/AuroraOSS/AuroraServices/-/releases)
 
 - **How to give *Aurora Services* system permissions?**
