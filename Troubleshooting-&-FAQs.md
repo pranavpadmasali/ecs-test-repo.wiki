@@ -161,7 +161,7 @@
   *Aurora Services* will NOT work if it is not installed as a system app.
 
   1. If you have Magisk installed then simply download the zip file from [GitLab](https://gitlab.com/AuroraOSS/AuroraServices/-/releases) and flash via Magisk.
-  If magisk is not installed then you can either install the 'magisk-unity' zip file  via TWRP or manually push `AuroraServices.apk` to `/system/priv-app` and `permissions_com.aurora.services.xml` to `/system/etc/permissions/`.
+  If magisk is not installed then you can either install the 'magisk-unity' zip file  via TWRP (root access is not needed) or manually push `AuroraServices.apk` to `/system/priv-app` and `permissions_com.aurora.services.xml` to `/system/etc/permissions/` (This needs root access!).
 
   2. Grant the required permissions & whitelist Aurora Store in the  services app.
 
