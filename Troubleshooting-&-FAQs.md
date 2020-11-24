@@ -207,4 +207,6 @@
 
 - **How do I join/contribute to *Aurora Store*?**
 
-  I am open to any kind of suggestions/feature request! You can either mail me at [whyorean@gmail.com](mailto:whyorean@gmail.com) or ping me on [Telegram](https://t.me/whyorean).
+  For code and UI improvements, do a Merge Request. These will not be looked as often, but if it's something major then we will consider merging.
+
+  For feature requests, open an issue with [Feature Request] at the start of your title. If in consideration there will be a 'Feature Request' label on your issue.
