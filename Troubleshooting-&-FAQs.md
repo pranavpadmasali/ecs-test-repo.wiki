@@ -1,4 +1,4 @@
-## Troubleshooting :gun: 
+## Troubleshooting :gun:
 
 - **Installation fails without warning post downloads.**
 
@@ -43,7 +43,7 @@
   3. Official Telegram Channel: [@AuroraOfficial](https://t.me/AuroraOfficial)
   4. GitLab: https://gitlab.com/AuroraOSS/AuroraStore/-/releases
 
-## Frequently Asked Questions :speech_balloon: 
+## Frequently Asked Questions :speech_balloon:
 
 - **Why the name "Aurora" Store?**
 
@@ -114,10 +114,6 @@
 
   However, you may want to be careful as **Google retains full rights to block any account under their Terms of Service 3.3**, because using Aurora Store clearly violates their terms of services. It might be worth using a dummy account for that reason.
 
-- **How do I log in if I have two-factor authentication enabled?**
-
-  You just need to get an app password from the Google dashboard and use that to login into *Aurora Store*.
-
 - **How do I purchase paid apps without using the Play Store app?**
 
   Purchase the apps from the [Google Play website](https://play.google.com/store), then log in using your own account in *Aurora Store* to download them.
@@ -156,7 +152,7 @@
   2. Open *Aurora Services* and follow the initial set-up instructions
 
   3. Open *Aurora Services*' settings and choose Aurora Services it as an install method.
-  
+
   You don't need to give *Aurora Store* system or root permissions; *Aurora Services* handles all install and uninstall requests in the background, which is why it has to be installed as a system app.
   Get Aurora Services from [here](https://gitlab.com/AuroraOSS/AuroraServices/-/releases)
 
@@ -200,9 +196,9 @@
 - **Why do some apps show updates in Aurora Store (Anonymous mode) but not in the Play Store (or vice-versa)?**
 
   Aurora Store's anonymous mode works by connecting to an random dummy account stored in the token dispenser server. These dummy accounts are created by volunteers from different countries and  some by the developer himself. Thus, every account has different locale settings by default according to the location where it was first created.
-  
+
   So next comes the Google Play Update roll-out mechanism. Google doesn't push app updates in one single attempt to all countries users. It's similar to staged updates & needs a lot of server syncing which takes time. Some apps are also blacklisted or restricted in specific countries and for specific devices (geolocked & device-restricted).
-  
+
   So while using Anonymous mode user are randomly connected to an Dummy account with different account locales which atlast alters the list of app updates accordingly. Additionally spoof settings can also be able to alter the apps updates list.
 
 - **How can I report a bug or suggest something?**
