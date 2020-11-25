@@ -1,5 +1,27 @@
 ## Troubleshooting :gun:
 
+- **I have a Huawei device and I can't log in!**
+
+  Chances are that you have a device running Android that was originally shipped without Google support. To the best of our knowledge, this includes:
+
+    - Huawei Mate 30 series
+
+	- Huawei Mate 40 Series
+
+	- Huawei P40 series
+
+	- Huawei P Smart S
+
+	- Huawei Mate Xs
+
+	- Huawei Y5p, Y6p, Y7p, Y8p
+
+	- Huawei Nova 7i, 7 SE
+
+	- Huawei Matepad T8, Pro 5g
+
+  Simply spoofing to another device configuration should help solve this problem.
+
 - **Installation fails without warning post downloads.**
 
   Bundled apps can't be installed on OEM ROMs due to shameless mods like (VirusCheck, Tracker Stats, etc.).
@@ -85,7 +107,7 @@
 
   - Aurora OSS follows a strict policy of no-logging, so no data is stored on the Dispenser Server.
 
-  For more info read [will add once page is added]().
+  For more info read [Anonymous Logins](https://gitlab.com/AuroraOSS/AuroraStore/-/wikis/Anonymous-Logins).
 
 - **Do I need to use my own Google account to log in?**
 
