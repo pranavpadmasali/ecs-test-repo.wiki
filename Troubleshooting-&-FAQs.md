@@ -123,7 +123,6 @@
   1. Go to Settings -> Networks -> Enable custom tokenizer
   2. Enter the Tokenizer URL given below:
     - Secondary: http://www.auroraoss.in:8080
-    - Under TOR Network: http://aurora7m7zxlrf4d.onion:8080
   3. Now retry Login as Anonymous.
 
   <br>
