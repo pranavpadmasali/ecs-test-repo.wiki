@@ -10,7 +10,7 @@ The goal of Aurora Store is to provide users an alternative to the Google Play S
 
 	There will no longer be support for _Aurora Services_. The reason for this is because there is no point for the continuation of its existence, since the installation method is replaced by _Aurora Store_:
 
-	1. Install _Aurora Store_ as a **system app**. This has the same effect as if you were to install _Aurora Services_ as a system application. This method does not require root but you will need an unlocked bootloader with a custom recovery like TWRP installed. This installation method is calles "Session".
+	1. Install _Aurora Store_ as a **system app**. This has the same effect as if you were to install _Aurora Services_ as a system application. This method does not require root but you will need an unlocked bootloader with a custom recovery like TWRP installed. This installation method is called "Session".
 
 	2. Install _Aurora Store_ as a **user app**. If you have root access you can give Aurora Store the permissions for "Root" installation method. There is no point to use _Aurora Services_ with root since you can give _Aurora Store_ root permissions already.
 
