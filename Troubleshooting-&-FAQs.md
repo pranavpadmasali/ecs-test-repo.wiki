@@ -135,6 +135,8 @@
 
   However, you may want to be careful as **Google retains full rights to block any account under their Terms of Service 3.3**, because using Aurora Store clearly violates their terms of services. It might be worth using a dummy account for that reason.
 
+  If you do happen to get your Google account banned, you can try appealing, which may or may not work. If they reject your appeal then there's nothing much you can do about that account. You can try your luck by filling out their form [here](https://support.google.com/accounts/contact/disabled2).
+
 - **How do I purchase paid apps without using the Play Store app?**
 
   Purchase the apps from the [Google Play website](https://play.google.com/store), then log in using your own account in *Aurora Store* to download them.
