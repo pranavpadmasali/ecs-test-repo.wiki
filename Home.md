@@ -1,5 +1,7 @@
 ## Welcome to the Aurora Store Wiki!
 
+![image](https://telegra.ph/file/f4feb47cfe853466eae6b.png)
+
 **Why create *Aurora Store*?**
 
 Long story short:
