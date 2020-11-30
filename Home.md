@@ -10,5 +10,7 @@ Unfortunately, we cannot always get by with just FOSS apps, so *Aurora Store* gi
 
 If you're a newcomer or have any questions, please read [Troubleshooting & FAQs](https://gitlab.com/AuroraOSS/AuroraStore/-/wikis/Troubleshooting-&-FAQs) before issuing problems on GitLab or asking for help in the Telegram support chat.
 
+If you're interested in Aurora Store's future development and what has changed since, read the [Roadmap](https://gitlab.com/AuroraOSS/AuroraStore/-/wikis/Roadmap) to know more!
+
 Other than that, indulge yourself with a good helping of wiki pages :laughing: 
 
