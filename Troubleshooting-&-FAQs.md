@@ -1,3 +1,6 @@
+:mag: Tip: Remember that you can use "Find in page" if your browser supports searching for quick reference! It'll save you time, unless you want to read the whole page, which also isn't  bad idea!
+
+
 ## Troubleshooting :gun:
 
 - **I have a Huawei device and I can't log in!**
