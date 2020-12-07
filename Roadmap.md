@@ -25,7 +25,7 @@ The goal of Aurora Store is to provide users an alternative to the Google Play S
 
   - **❓ Spoofing to be removed from Aurora Store and separate solution for spoofing**
 
-	[Info has not been disclosed as of now.]
+	[Info has been disclosed for now.]
 
   - **⏳ Major Token Dispenser API changes and exclusive use for _Aurora Store_ only!**
 
