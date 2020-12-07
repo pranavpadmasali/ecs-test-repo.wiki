@@ -63,7 +63,7 @@
 
   Please download all latest AuroraOSS apps from any of the below mentioned sources only:
 
-  1. F-Droid: https://f-droid.org/repo/com.aurora.store
+  1. F-Droid: https://f-droid.org/en/packages/com.aurora.store/
   2. AuroraOSS Website: https://auroraoss.com/downloads.php
   3. Official Telegram Channel: [@AuroraOfficial](https://t.me/AuroraOfficial)
   4. GitLab: https://gitlab.com/AuroraOSS/AuroraStore/-/releases
