@@ -4,6 +4,8 @@ The goal of Aurora Store is to provide users an alternative to the Google Play S
   
 ⏳ = Work In Progress
 
+❓ = Unknown Stage
+
 ## version 4
 
   - **⏳ Remove support for _Aurora Services_**
@@ -16,7 +18,20 @@ The goal of Aurora Store is to provide users an alternative to the Google Play S
 
 	3. If you have no root access available, the default installation method will be "Native".
 
-  - **New UI**
+
+  - **⏳ New UI**
+
+	New UI for a new version :smile_cat: 
+
+  - **❓ Spoofing to be removed from Aurora Store and separate solution for spoofing**
+
+	[Info has not been disclosed as of now.]
+
+  - **⏳ Major Token Dispenser API changes and exclusive use for _Aurora Store_ only!**
+
+ 	We have seen major issues with the main server being overloaded with during version 3 lately, and the developer has been trying to counter this with a solution.
+
+	After this build has been released, the way token dispensers work will be much different than it is now, which is to help reduce the workload of the main server. The main dispenser server will also now be available for _Aurora Store_ only. This should help lower the chances of server downsides and faster loading times.
 
 ## version 3
 
