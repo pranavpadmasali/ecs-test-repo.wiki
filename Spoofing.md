@@ -1,1 +1,1 @@
-[Info has been disclosed until release of Aurora Store version 4.
+[Info has been disclosed until release of Aurora Store version 4]
