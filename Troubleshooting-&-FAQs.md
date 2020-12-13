@@ -3,6 +3,16 @@
 
 ## Troubleshooting :gun:
 
+- **My exported device info won't work in spoofing!**
+
+  Most likely the platforms property in the export file is missing. This sometimes happens while exporting on some devices. The only way to fix this is to manually input a new line with the content below:
+
+  ```
+  Platforms = arm64-v8a, armeabi-v7a, armeabi
+  ```
+
+  Remember to check what architecture your device supports! You can easily check it with either of these apps: [CPU-Z](https://play.google.com/store/apps/details?id=com.cpuid.cpu_z&hl=en&gl=US), [DevCheck](https://play.google.com/store/apps/details?id=flar2.devcheck&hl=en&gl=US), [Castro](https://play.google.com/store/apps/details?id=com.itemstudio.castro&hl=en&gl=US) or just search for your device on [GSMArena](https://www.gsmarena.com/). DO NOT just copy-paste the line above and blame us if it doesn't work.
+
 - **I have a Huawei device and I can't log in!**
 
   Chances are that you have a device running Android that was originally shipped without Google support. To the best of our knowledge, this includes:
