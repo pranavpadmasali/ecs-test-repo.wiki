@@ -1,3 +1,5 @@
+![Roadmap](https://telegra.ph/file/732c1e50d8c7febfe8c63.png)
+
 The goal of Aurora Store is to provide users an alternative to the Google Play Store that works well, packed with important privacy features as well as stunning and pleasant-looking UI. Here is a list of the important stuff of what we've achieved and changed so far.
 
 ✅ = Completed 
