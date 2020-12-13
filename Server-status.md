@@ -1,3 +1,5 @@
+![Server status](https://telegra.ph/file/5bb8488c1b393179e3105.png)
+
 See the current status of the token dispenser servers below:
 
 |Server|Status|
