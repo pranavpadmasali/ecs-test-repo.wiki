@@ -1,3 +1,5 @@
+![Anonymous Logins](https://telegra.ph/file/d74a0829516e7f008c48f.png)
+
 ## How does it work?
 
 **Anonymous login feature is great for privacy enthusiasts however there are certain things you should know.**
