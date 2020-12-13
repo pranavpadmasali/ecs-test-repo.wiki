@@ -128,7 +128,7 @@
 
 - **What is the token dispenser?**
 
-  The token dispenser is a server which provides login credentials to Aurora Store for Anonymous Logins. You can check the current status of the token dispenser by using `/status` in the Telegram group.
+  The token dispenser is a server which provides login credentials to Aurora Store for Anonymous Logins. You can check the current status of the token dispenser servers [here](https://gitlab.com/AuroraOSS/AuroraStore/-/wikis/Server-status) or by using `/status` in the Telegram group.
 
   If due to some reasons primary token dispenser gone DOWN/OFFLINE & you are unable to login, then please enable the secondary token dispenser URL for the time being.
 
