@@ -1,3 +1,5 @@
+![Troubleshooting & FAQs](https://telegra.ph/file/32afc34493c547a995d3e.png)
+
 :mag: Tip: Remember that you can use "Find in page" if your browser supports searching for quick reference! It'll save you time, unless you want to read the whole page, which also isn't  bad idea!
 
 
