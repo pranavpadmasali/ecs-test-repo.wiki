@@ -22,7 +22,7 @@
 
     3. Try updating your Chrome/WebView with Aurora Store again.
 
-  You can download the stable Trichrome library [here](https://www.apkmirror.com/apk/google-inc/trichrome-library/#variants).
+  You can download the stable Trichrome library from apkmirror [here](https://www.apkmirror.com/apk/google-inc/trichrome-library/#variants).
 
   Read more about Trichrome on the Chromium Shared Libraries [documentation](https://chromium.googlesource.com/chromium/src.git/+/master/docs/android_native_libraries.md).
 
