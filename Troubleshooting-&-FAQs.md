@@ -5,6 +5,27 @@
 
 ## Troubleshooting :gun:
 
+- **Installing/updating Google Chrome or Google/Android System WebView responds with "incompatible app"!**
+
+  Both of these apps are not easy to install/update. Basically, Google messed things up and gave Android users more problems.
+
+  > Chrome is no longer used as a WebView implementation in Q+. We've moved to a new model for sharing common code between Chrome and WebView (called "Trichrome") which gives the same benefits of reduced download and install size while having fewer weird special cases and bugs.
+~ Source: [androidpolice.com](https://www.androidpolice.com/2019/10/24/android-10-no-longer-uses-chrome-app-to-render-pages-inside-apps/)
+
+  The trichrome library is split into 4 variants, just like Google Chrome: Stable, Beat, Dev, Canary. 
+
+  To install Chrome and WebView variants, follow the steps below:
+
+    1. Firstly, download the trichrome library apk variant according to the Chrome/WebView version you have/to the one you want to update to.
+
+    2. Install the apk onto your device.
+
+    3. Try updating your Chrome/WebView with Aurora Store again.
+
+  You can download the stable Trichrome library [here](https://www.apkmirror.com/apk/google-inc/trichrome-library/#variants).
+
+  Read more about Trichrome on the Chromium Shared Libraries [documentation](https://chromium.googlesource.com/chromium/src.git/+/master/docs/android_native_libraries.md).
+
 - **My exported device info won't work in spoofing!**
 
   Most likely the platforms property in the export file is missing. This sometimes happens while exporting on some devices. The only way to fix this is to manually input a new line with the content below:
