@@ -2,9 +2,9 @@
 
 See the current status of the token dispenser servers below:
 
-|Server|Status|
-|---|---|
-|auroraoss.com|[![Website auroraoss.com:8080](https://img.shields.io/website-up-down-green-red/http/auroraoss.com:8080.svg)](http://auroraoss.com:8080)|
-|auroraoss.in|[![Website auroraoss.in:8080](https://img.shields.io/website-up-down-green-red/http/auroraoss.in:8080.svg)](http://auroraoss.in:8080)|
+|Server|Status|Uptime|
+|------|------|------|
+|auroraoss.com|[![Website auroraoss.com:8080](https://img.shields.io/website/http/auroraoss.com:8080.svg)](http://auroraoss.com:8080)|![Uptime Robot ratio (30 days)](https://img.shields.io/uptimerobot/ratio/m786651508-fad67a53ecfca2d106edc6d0)|
+|auroraoss.in|[![Website auroraoss.in:8080](https://img.shields.io/website/http/auroraoss.in:8080.svg)](http://auroraoss.in:8080)|![Uptime Robot ratio (30 days)](https://img.shields.io/uptimerobot/ratio/m786651524-7fd4fe056ae1389d3157b60d)|
 
 See real-time status and history [here](https://stats.uptimerobot.com/D6QpBHB11l).
