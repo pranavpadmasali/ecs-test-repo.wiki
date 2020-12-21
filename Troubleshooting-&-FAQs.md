@@ -169,7 +169,7 @@
 
   The main reason would be having the possibility to download apps purchased by yourself or to access your wishlist. Other reasons for using your own account could be having beta updates available, as this isn't possible for dummy accounts, or to reduce the possibility of having issues with Aurora Store when using dummy accounts.
 
-  However, you may want to be careful as **Google retains full rights to block any account under their [Terms of Service §4](https://play.google.com/intl/en-us_us/about/play-terms/index.html)**, because using Aurora Store clearly violates their terms of services. Being banned means that the very  Google account you used to sign in with will be blocked forever. It might be worth using a dummy account for that reason.
+  However, you may want to be careful as **Google retains full rights to block any account under their [Google Play Terms of Service §4](https://play.google.com/intl/en-us_us/about/play-terms/index.html)**, because using Aurora Store clearly violates their terms of services. Being banned means that the very  Google account you used to sign in with will be blocked forever. It might be worth using a dummy account for that reason.
 
   If you do happen to get your Google account banned, you can try appealing, which may or may not work. If they reject your appeal then there's nothing much you can do about that account. You can try your luck by filling out their form [here](https://support.google.com/accounts/contact/disabled2).
 
