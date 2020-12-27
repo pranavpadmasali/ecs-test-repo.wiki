@@ -1,6 +1,6 @@
 ## Welcome to the Aurora Wiki for Aurora Store!
 
-![image](https://telegra.ph/file/9713522f1075b19b68dd9.jpg)
+![image](https://telegra.ph/file/a6e3ec8863d2b5de8d844.jpg)
 
 **Why create *Aurora Store*?**
 
