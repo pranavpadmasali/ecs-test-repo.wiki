@@ -11,7 +11,7 @@
 
   Steps:
   1. Go to Settings -> Networks -> Enable custom tokenizer
-  2. Enter the following Tokenizer URL: http://www.auroraoss.in:8080
+  2. Enter the secondary token dispenser server URL: http://www.auroraoss.in:8080
   3. Now retry Login as Anonymous.
 
 <br>
