@@ -5,6 +5,17 @@
 
 ## Troubleshooting :gun:
 
+- **Failed to Build Api**
+
+  If due to some reason the primary token dispenser has gone DOWN/OFFLINE & you are unable to login, then please enable the secondary token dispenser URL for the time being.
+
+  Steps:
+  1. Go to Settings -> Networks -> Enable custom tokenizer
+  2. Enter the following Tokenizer URL: http://www.auroraoss.in:8080
+  3. Now retry Login as Anonymous.
+
+<br>
+
 - **Installing/updating Google Chrome or Google/Android System WebView responds with "incompatible app"!**
 
   If you are using Android 10+ (Q and above), both of these apps are not easy to install/update. Basically, Google messed things up and gave Android users more work to do.
@@ -152,16 +163,6 @@
 - **What is the token dispenser?**
 
   The token dispenser is a server which provides login credentials to Aurora Store for Anonymous Logins. You can check the current status of the token dispenser servers [here](https://gitlab.com/AuroraOSS/AuroraStore/-/wikis/Server-status) or by using `/status` in the Telegram group.
-
-  If due to some reasons primary token dispenser gone DOWN/OFFLINE & you are unable to login, then please enable the secondary token dispenser URL for the time being.
-
-  Steps:
-  1. Go to Settings -> Networks -> Enable custom tokenizer
-  2. Enter the Tokenizer URL given below:
-    - Secondary: http://www.auroraoss.in:8080
-  3. Now retry Login as Anonymous.
-
-  <br>
 
   If you would like to create and host your own token dispenser server, check out the source code [here](https://github.com/whyorean/AuroraDispenser).
 
