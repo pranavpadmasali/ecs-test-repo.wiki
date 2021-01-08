@@ -162,9 +162,9 @@
 
 - **What is the token dispenser?**
 
-  The token dispenser is a server which provides login credentials to Aurora Store for Anonymous Logins. You can check the current status of the token dispenser servers [here](https://gitlab.com/AuroraOSS/AuroraStore/-/wikis/Server-status) or by using `/status` in the Telegram group.
+  The token dispenser is a server which provides login credentials to Aurora Store for Anonymous Logins. You can check the current status of the token dispenser servers [here](https://gitlab.com/AuroraOSS/AuroraStore/-/wikis/Server-status) or by using `/status`* in the Telegram group.
 
-  Our current token dispenser urls are:
+  Our current token dispenser URLs are:
 
   - Primary: http://auroraoss.com:8080
   - Secondary: http://auroraoss.in:8080
@@ -174,6 +174,8 @@
   The experimental server is not ready for the public, as we are testing some internal security stuff so that it will be ready when v4 is out.
 
   If you would like to create and host your own token dispenser server, check out the source code [here](https://github.com/whyorean/AuroraDispenser).
+
+  *The `/status` command is currently disabled for spam reduction. Please head to [server status](https://gitlab.com/AuroraOSS/AuroraStore/-/wikis/Server-status) page to see if servers are up or down.
 
 - **Why would I use my own account? Is it safe?**
 
