@@ -150,9 +150,9 @@
 
   For anonymous logins, following data is sent to Aurora Dispenser Server:
 
-  - a GET request to obtain a authentication token. This token is generated server side so no user data is leaked. All the requests are made to Google from the Dispenser Server's IP.
+  - a GET request to obtain an authentication token. This token is generated server side so no user data is leaked. All the requests are made to Google from the Dispenser Server's IP.
 
-  - Aurora OSS follows a strict policy of no-logging, so no data is stored on the Dispenser Server.
+  - AuroraOSS follows a strict policy of no-logging, so no data is stored on the dispenser servers.
 
   For more info read [Anonymous Logins](https://gitlab.com/AuroraOSS/AuroraStore/-/wikis/Anonymous-Logins).
 
@@ -163,6 +163,15 @@
 - **What is the token dispenser?**
 
   The token dispenser is a server which provides login credentials to Aurora Store for Anonymous Logins. You can check the current status of the token dispenser servers [here](https://gitlab.com/AuroraOSS/AuroraStore/-/wikis/Server-status) or by using `/status` in the Telegram group.
+
+  Our current token dispenser urls are:
+
+  - Primary: http://auroraoss.com:8080
+  - Secondary: http://auroraoss.in:8080
+  - Experimental: https://auoraoss.com:6969
+
+    <br>
+  The experimental server is not ready for the public, as we are testing some internal security stuff so that it will be ready when v4 is out.
 
   If you would like to create and host your own token dispenser server, check out the source code [here](https://github.com/whyorean/AuroraDispenser).
 
