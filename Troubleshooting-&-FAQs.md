@@ -168,10 +168,8 @@
 
   - Primary: http://auroraoss.com:8080
   - Secondary: http://auroraoss.in:8080
-  - Experimental: https://auoraoss.com:6969
 
     <br>
-  The experimental server is not ready for the public, as we are testing some internal security stuff so that it will be ready when v4 is out.
 
   If you would like to create and host your own token dispenser server, check out the source code [here](https://github.com/whyorean/AuroraDispenser).
 
