@@ -10,9 +10,9 @@ The goal of Aurora Store is to provide users an alternative to the Google Play S
 
 ## version 4
 
-  - **⏳ Remove support for _Aurora Services_**
+  - **⏳ Potential support removal for _Aurora Services_**
 
-	There will no longer be support for _Aurora Services_. The reason for this is because there is no point for the continuation of its existence, since the installation method is replaced by _Aurora Store_:
+	There may no longer be support for _Aurora Services_. The reason for this is because there is no point for the continuation of its existence, since the installation method is replaced by _Aurora Store_:
 
 	1. Install _Aurora Store_ as a **system app**. This has the same effect as if you were to install _Aurora Services_ as a system application. This method does not require root but you will need an unlocked bootloader with a custom recovery like TWRP installed. This installation method is called "Session".
 
@@ -20,12 +20,14 @@ The goal of Aurora Store is to provide users an alternative to the Google Play S
 
 	3. If you have no root access available, the default installation method will be "Native".
 
+	However, after the recent release of the public alpha of Aurora Store v4, we have come to realize some people will still want to use Aurora Services. We are now considering whether or not we should still maintain support for Aurora Services. 
+
 
   - **⏳ New UI**
 
 	New UI for a new version :smile_cat: 
 
-  - **❓ Spoofing to be removed from Aurora Store and separate solution for spoofing**
+  - **❓ Location spoofing to be removed from Aurora Store and separate solution for spoofing**
 
 	[Info has been closed for now.]
 
@@ -35,9 +37,30 @@ The goal of Aurora Store is to provide users an alternative to the Google Play S
 
 	After this build has been released, the way token dispensers work will be much different than it is now, which is to help reduce the workload of the main server. The main dispenser server will also now be available for _Aurora Store_ only. This should help lower the chances of server downsides and faster loading times.
 
-- **⏳ Add new device configurations for spoofing**
+  - **⏳ Add new device configurations for spoofing**
 
 	In this build, a few more device configs with newer versions of Android will be added for device spoofing, as some are rather outdated. This gives users the opportunity to install e.g. apps with features exclusively for Android 11, but not for your device. (Note that you have to have the same Android version for those features to work!)
+
+***
+  - **✅ Completed stuff**
+
+	1. You can browse streams similar to Play Store, ie For You, Editor's Choice, Early Access. EC & EA is not available on anonymous logins
+	2. App Library, so you can track your app install history.
+	3. App-on-Sale, uses a 3rd party API for index, but app data is fetched from Google's servers
+	4. A dedicated section for Games
+	5. A new improved App UI
+	6. A lot of under the hood improvements.
+	7. Rewritten in Kotlin
+
+***
+
+  - **✅  Stuff that's changed**
+
+	Here are few things that will no longer be available or has changed:
+	1. Geo-spoof, would provide a companion app to facilitate the same, if required.
+	2. Favourite app, will add something called similar to WishList, limited to google login only.
+	3. Anonymous logins now use your device-config to create session, so your device-config is sent to my dispenser server. It may sound scary but it is not, here is a sample (https://gitlab.com/AuroraOSS/gplayapi/-/blob/master/src/main/resources/op_8_pro.properties) of what I send to my dispenser in order to create a anonymous session.
+
 
 ## version 3
 
