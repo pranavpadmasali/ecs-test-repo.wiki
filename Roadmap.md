@@ -25,7 +25,7 @@ The goal of Aurora Store is to provide users an alternative to the Google Play S
 
   - **⏳ New UI**
 
-	New UI for a new version :smile_cat: 
+	Major changes to the UI for a new version :smile_cat: 
 
   - **❓ Location spoofing to be removed from Aurora Store and separate solution for spoofing**
 
@@ -40,6 +40,10 @@ The goal of Aurora Store is to provide users an alternative to the Google Play S
   - **⏳ Add new device configurations for spoofing**
 
 	In this build, a few more device configs with newer versions of Android will be added for device spoofing, as some are rather outdated. This gives users the opportunity to install e.g. apps with features exclusively for Android 11, but not for your device. (Note that you have to have the same Android version for those features to work!)
+
+  - **⏳ Support for Android TV and Android 4.4+ (KitKat)**
+
+	For Android TV there will most likely be a Web App version built and for Android Kitkat another seperate version, could also possibly be merged to the current alpha version.
 
 ***
   - **✅ Completed stuff**
