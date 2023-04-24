@@ -7,4 +7,4 @@ Other than that, indulge yourself with a good helping of docs!
 ## Table of Contents
 
 - Anonymous Logins
-- Troubleshooting
+- [Troubleshooting](Troubleshooting)
