@@ -227,4 +227,4 @@ This is how Google determines the location of your account:
 
 > An IP address (also called Internet address) is assigned to your device by your Internet Service Provider, and is a requirement to use the Internet. IP addresses are used to make the connection between your device and the websites and services that you use. IP addresses are roughly based on geography. This means that any website that you use, including google.com, may get some information about your general area.
 > 
-> ~ Source: [Google Policies (opens new window)](https://policies.google.com/technologies/location-data?hl=en-GB)
+> ~ Source: [Google Policies](https://policies.google.com/technologies/location-data?hl=en-GB)
