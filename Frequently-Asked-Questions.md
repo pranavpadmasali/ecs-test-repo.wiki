@@ -36,18 +36,7 @@ We deem this necessary, because it is to ensure a minimum safety for AuroraOSS, 
 
 #### What data does Aurora Store send to Google?
 
-Aurora Store does its best to send the least amount of information possible.
-
-To provide basic functionalities, the following is sent:
-
-- A list of package names of your installed apps (for fetching updates). You can select apps to be blacklisted in order to avoid sending package info to Google.
-- Your search queries and your downloads for obvious reasons.
-- Your IP address for network requests (this is a requirement for any app that requires internet access!)
-
-For anonymous logins, following data is sent to Aurora Dispenser Server:
-
-- A GET request to obtain an authentication token. This token is generated server side so no user data is leaked. Requests upon creating sessions are made and sent to Google from the dispenser server's IP.
-- AuroraOSS follows a strict policy of no-logging, so no data except IP addresses (only if rate-limiter on our server deems the IP as rate-limit-worthy or ban-worthy) are stored on the dispenser server.
+Please read our [Privacy Policy](https://gitlab.com/AuroraOSS/AuroraStore/-/blob/master/POLICY.md)
 
 #### What are nightly autobuilds?
 
