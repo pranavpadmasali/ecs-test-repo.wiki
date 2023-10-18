@@ -107,13 +107,17 @@ Not unless they are on discount or made free.
 
 ## Filters
 
+#### What is Aurora Store app only filter?
+
+This filter, when enables list only those apps that were installed or updated by Aurora Store.
+
 #### What is the F-Droid filter?
 
-Since F-Droid signs APKs with its own keys, the Play store variants of apps cannot be installed over them. The F-Droid filter excludes all the apps it finds with F-Droid signatures on your device to prevent such conflicts.
+Since F-Droid signs APKs with its own keys, the Play store variants of apps cannot be installed over them. The F-Droid filter excludes all the apps it finds with F-Droid signatures or installer package as "org.fdroid.fdroid" or "org.fdroid.fdroid.privileged"  on your device to prevent such conflicts.
 
 #### What is the Google filter?
 
-By enabling this filter, you can remove all Google Apps from your search query results and from categories. This is pretty useful for those ungoogled people out there.
+By enabling this filter, you can remove all Google Apps from updates & installed app list.
 
 ## Downloads & Installation
 
