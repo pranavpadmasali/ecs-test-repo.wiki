@@ -30,10 +30,6 @@ Aurora Store is fully open-source and verified by F-Droid. If you're asking abou
 
 Similar to Aurora Store v3, version 4 of Aurora Store is rewritten from scratch, but now in Kotlin language. This means that each and every feature and UI elements needs to be implemented accordingly. With new features, bugs come popping up every now and then, bit & pieces to improve while keeping it as stable as possible. As you can see, this takes time and effort so please have some patience!
 
-#### Why do I need to accept the Terms Of Service for Aurora Store?
-
-We deem this necessary, because it is to ensure a minimum safety for AuroraOSS, in case some individual or group wants to harm us in any way by using Aurora Store as leverage. It's also a way to ask users to be aware what they're signing up for, so we urge and encourage you to read it to inform yourselves of what Aurora Store is capable of doing and . If you find anything useful for or strange in our [Terms Of Service](https://gitlab.com/AuroraOSS/AuroraStore/-/blob/master/TermsOfService.md), don't hesitate to contact us on our Telegram group.
-
 #### What data does Aurora Store send to Google?
 
 Please read our [Privacy Policy](https://gitlab.com/AuroraOSS/AuroraStore/-/blob/master/POLICY.md)
