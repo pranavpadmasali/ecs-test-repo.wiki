@@ -1,31 +1,5 @@
 This page contains answers to some of the most common issues user face when using Aurora Store and how they can mitigate them.
 
-##  Miscellaneous
-
-#### Installing/updating Google Chrome or Google/Android System WebView responds with "Incompatible app"!
-
-If you are using Android 10+ (Q and above), both of these apps are not easy to install/update. Basically, Google messed things up and gave Android users more work to do.
-
-> Chrome is no longer used as a WebView implementation in Q+. We've moved to a new model for sharing common code between Chrome and WebView (called "Trichrome") which gives the same benefits of reduced download and install size while having fewer weird special cases and bugs.
-> 
-> ~ Source: [androidpolice.com](https://www.androidpolice.com/2019/10/24/android-10-no-longer-uses-chrome-app-to-render-pages-inside-apps/)
-
-The trichrome library is split into 4 variants, just like Google Chrome: Stable, Beta, Dev, Canary.
-
-To install Chrome and WebView variants, follow the steps below:
-
-1. Firstly, download the trichrome library apk variant according to the Chrome/WebView version you have/to the one you want to update to.
-2. Install the apk onto your device.
-3. Try updating your Chrome/WebView with Aurora Store again.
-
-You can download the stable Trichrome library from [apkmirror](https://www.apkmirror.com/apk/google-inc/trichrome-library/#variants).
-
-Read more about Trichrome on the Chromium Shared Libraries [documentation](https://chromium.googlesource.com/chromium/src.git/+/master/docs/android_native_libraries.md).
-
-#### Why do I have two Aurora Store apps after installing the new builds?
-
-This might be due to the fact that you have subversions of Aurora Store (Beta & Nightly) installed instead of Aurora Store version 4 **Stable**, which is comes with a corresponding package names. You can uninstall those or keep it if you want.
-
 ## Login Problems
 
 - **"BadRequest"** → I have a Huawei device and I can't log in!
@@ -61,16 +35,15 @@ This might be due to the fact that you have subversions of Aurora Store (Beta & 
 
 ## Installation Problems
 
-#### Bundled apps (split apks) can't be installed on OEM ROMs, i.e. MIUI, Oppo, due to shameless mods like (VirusCheck, Tracker Stats, etc.).
+#### Bundled apps (split apks) can't be installed on OEM ROMs, i.e. MIUI, Oppo, due to mods like (VirusCheck, Tracker Stats, etc.).
 
 Pick **one** of these workarounds:
 
-1.  Turn off vendor optimizations (like MIUI Optimizations, _not_ battery optimizations).
-2.  Use the Aurora Services installation method.
-3.  Use the root installation method.
-4.  Install the original Android Package installer and try
+- Turn off vendor optimizations (like MIUI Optimizations, _not_ battery optimizations).
+- Use the root or Shizuku installation method
+- Install the original Android Package installer and try
 
-For the fourth workaround, you might need to install it as a system app for it to be able to use session installer and removing MIUI's package installer might help further. The problem with MIUI is that it only allows installations through Google Play Store and Xioami GetApps. You can get the Android Package installer from [apkmirror (opens new window)](https://www.apkmirror.com/apk/google-inc/package-installer/).
+For the last workaround, you might need to install it as a system app for it to be able to use session installer and removing MIUI's package installer might help further. The problem with MIUI is that it only allows installations through Google Play Store and Xioami GetApps. You can get the Android Package installer from [apkmirror (opens new window)](https://www.apkmirror.com/apk/google-inc/package-installer/).
 
 You may not be able to disable MIUI Optimizations through developer options anymore after MIUI 12 on EU versions because MIUI is just being MIUI.
 
@@ -124,17 +97,10 @@ There is a high possibility that the app you want to look for is geo-locked, mea
 
 #### Device-specific app
 
-The app you are searching for could be hardware specific or OS specific. For example, Google Camera only available for Pixel devices and OnePlus Launcher for OnePlus devices can only run with native libs or flags. You can't install these on other devices even with Google Play Store, so forget using Aurora Store.
+The app you are searching for could be hardware-specific or OS-specific. For example, Google Camera only available for Pixel devices and OnePlus Launcher for OnePlus devices can only run with native libs or flags. You can't install these on other devices even with Google Play Store, so forget using Aurora Store.
 
 ## Not Working Whatsoever
 
-Check if you are using the latest Stable build or Nightly builds. For some reason some people have reported issues while installing older versions of Aurora Store from third-party sources like Softonic and Uptodown.
-
-Please download all latest AuroraOSS apps from any of the below mentioned sources only:
-
-1.  F-Droid: [https://f-droid.org/en/packages/com.aurora.store/](https://f-droid.org/en/packages/com.aurora.store/)
-2.  AuroraOSS Website: [https://auroraoss.com/download/](https://auroraoss.com/download/)
-3.  Official Telegram Channel: [@AuroraOfficial](tg://resolve?domain=AuroraOfficial)
-4.  GitLab: [https://gitlab.com/AuroraOSS/AuroraStore/-/releases](https://gitlab.com/AuroraOSS/AuroraStore/-/releases)
+Check if you are using the latest Stable build or Nightly builds. For some reason, some people have reported issues while installing older versions of Aurora Store from third-party sources like Softonic and Uptodown.
 
 If you still can't figure out why, consult us on our Telegram Group chat or open an issue on GitLab if you must.
