@@ -31,3 +31,30 @@ Again there can be multiple reasons:
 - Network configuration, make sure Aurora Store has access to internet.
 - Network filter, make sure you haven't blacklisted "Cloud Flare" all the dispenser are behind Cloud Flare, so if its DNS is blocked, you cant reach dispensers.
 - Tor connections \[OR\] Orbot setup, again Cloud Flare has some weird issues with TOR setup, I'm looking into it.
+
+### How to create an Account?
+
+- Head to the Google Signup Page [here](https://accounts.google.com/signup)
+- Enter Details
+   - You may choose to fill in random form values
+   - Be nice & DO NOT fill offensive data
+   - Choose a strong password, try [Genratr](https://www.genratr.com)
+- Do not fill in Phone numbers & backup emails
+   - If a phone number is mandatory, change network or use a VPN
+   - If backup email is mandatory, fill in `aurora.oss.backup@gmail.com`
+
+### How to generate AAS Token?
+
+- Download & Install Authenticator App from [here](https://github.com/whyorean/Authenticator/releases/download/1.0.2/Authenticator_v1.0.2.apk)
+   - Another opensource app by Aurora OSS Dev, [source](https://github.com/whyorean/Authenticator)
+- Open the App & Fill the email & password for the newly created account
+   - The app will ask you to accept the Google TOS 
+- Once TOS is accepted, it will generate an AAS token for you
+
+### Want to share an account with Aurora Account Pool?
+
+- Create a new account
+- Generate the AAS Token
+- Share the Email + AAS Token (no password required) with the Aurora OSS Team
+   - Share it directly to dev [here](https://t.me/whyorean) 
+   - Share it with team (admins & mods) [here](https://t.me/AuroraSupport)
