@@ -129,72 +129,19 @@ The path will then be **Internal Storage** → **Aurora** → **Store** → **Do
 
 #### How does Aurora Store install apps?
 
-Aurora Store can install apps in 4 ways:
+Aurora Store can install apps in different ways (installers):
 
--   **Session** (Recommended) - Works in a similar way to [SAI (opens new window)](https://github.com/Aefyr/SAI). There are 2 ways session installer can be used. If you have Aurora Store installed as a system application, this will have the same effect as if you were to install Aurora Services as a system application. However, you will need an unlocked bootloader with a custom recovery similar to TWRP installed.
+- **Session** (Recommended & Default): Session Installer uses the default app installation mechanism Android provides. This is the safest and recommended installer for installing apps as it doesn't require using a 3rd-party app or doing any kind of modifications to the OS.
+
+- **Root** (Requires [Magisk](https://topjohnwu.github.io/Magisk/)): Root Installer requires root permissions. It has the benefit of automatically installing apps in the background as soon as they are downloaded. Additionally, it mocks the installation source name to `com.android.vending` (Google Play Store).
+
+- **Shizuku** (Requires [Shizuku](https://shizuku.rikka.app/)): Only supported on Android 8.0+ devices, Shizuku Installer uses the same technique as Session Installer. Using Shizuku allows us to bypass the hidden API restrictions imposed by the OS to allow background installation and mock the installation source name to `com.android.vending` (Google Play Store).
+
+- **App Manager** (Requires [App Manager](https://muntashirakon.github.io/AppManager/en/)): The App Manager Installer uses App Manager to install the apps.
+
+Apart from these installers, two additional choices were also supported in the past namely Native Installer and Aurora Services. However, both have been deprecated and users are advised to switch to a supported one.
     
--   **Native** - Whenever an app is downloaded, it will open the native android installer screen. This doesn't require root or system permissions, but does _not_ support split apk installations.
-    
--   **Root** - By giving Aurora Store root or system permissions, it will automatically install apps in the background as soon as they are downloaded.
-    
--   **Aurora Services** - By installing Aurora Services as a system app, Aurora Store can automatically install apps in background after the download complete.
-    
-
-## Aurora Services **system-only**
-
-#### How do I use Aurora Services?
-
-1. Install Aurora Services as a system app.
-2. Open Aurora Services and follow the initial set-up instructions.
-3. Open Aurora Services settings and choose Aurora Services it as an installation method.
-
-You don't need to give Aurora Store system or root permissions; Aurora Services handles all install and uninstall requests in the background, which is why it has to be installed as a system app. Get Aurora Services on [GitLab (opens new window)](https://gitlab.com/AuroraOSS/AuroraServices/-/releases).
-
-#### How to give Aurora Services system permissions?
-
-Aurora Services will _not_ work if it is not installed as a system app. You _must_ have an unlocked bootloader for the following to work.
-
-1.  If you have Magisk installed then simply download the zip file from [GitLab](https://gitlab.com/AuroraOSS/AuroraServices/-/releases) and flash via Magisk. If Magisk is present then you can:
-    -   either flash the 'magisk-unity' zip file via TWRP
-    -   or unzip the zip file and manually push `AuroraServices.apk` to `/system/priv-app` and `permissions_com.aurora.services.xml` to `/system/etc/permissions/` (check How-To below)
-2.  Grant the required permissions.
-3.  Set installation method in the Aurora Store settings to Aurora Services (**Settings** → **Installations** → **Installation method** → **Aurora Services**).
-
-> Be careful!
->
-> Make sure to follow every step through if you want to manually push files to system. You may end up breaking things if you aren't careful. Linux knowledge would come in handy.
-
-How to push files to /system with TWRP
-
-1.  Go to **Mount** and tick 'System'.
-2.  Go back and go to **Advanced** → **Terminal**.
-3.  Find the directory where AuroraServices.apk is located (most likely **Internal Storage** → **Download**).
-4.  Copy the app-folder/apk-file and paste it in system files:
-
-``` shell
-cp -R /path/to/appFolder /system/priv-app/
-# If the .apk file is located in the internal storage Download folder 
-cp -R /sdcard/Download/AuroraServices/AuroraServices.apk /system/priv-app/
-# If you are currently accessing the Download folder in internal storage
-cd /sdcard/Download/
-mkdir /system/priv-app/AuroraServices/
-cp AuroraServices.apk /system/priv-app/
-```
-
-5.  Copy the xml file and paste it in system files:
-
-```shell
-cp /path/to/xmlFile /system/etc/permissions/
-# If the .xml file is located in the internal storage Download folder 
-cp /sdcard/Download/permissions_com.aurora.services.xml /system/etc/permissions/
-# If you are currently accessing the Download folder in internal storage
-cd /sdcard/Download/
-cp permissions_com.aurora.services.xml /system/priv-app/
-```
-
-6.  Reboot to system (reboot the device).
-
-#### Can Aurora Download and install Split or Bundled APKs?
+#### Can Aurora download and install Split or Bundled APKs?
 
 Yes, it can install both with or without root.
 
